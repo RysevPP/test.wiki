@@ -7,4 +7,4 @@ Welcome to the test wiki!
 #### и Ещёёёё
 [На Dnjhfz](Dnjhfz)
 
-[Привет](www.ya.ru)
+[Привет](http://www.ya.ru)
